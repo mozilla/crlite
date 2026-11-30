@@ -3,8 +3,8 @@
  * file, You can obtain one at http://mozilla.org/MPL/2.0/. */
 
 use crate::{
-    crlite_key, decode_serial, CheckableFilter, FilterBuilder, KnownSerialIterator, ReasonSet,
-    RevokedSerialAndReasonIterator, Serial,
+    CheckableFilter, FilterBuilder, KnownSerialIterator, ReasonSet, RevokedSerialAndReasonIterator,
+    Serial, crlite_key, decode_serial,
 };
 use rust_cascade::{Cascade, CascadeBuilder, ExcludeSet, HashAlgorithm};
 
@@ -14,8 +14,8 @@ use std::fs::File;
 use std::io::prelude::Write;
 use std::path::Path;
 
-use rand::rngs::OsRng;
 use rand::RngCore;
+use rand::rngs::OsRng;
 
 impl FilterBuilder for CascadeBuilder {
     type ExcludeSetType = ExcludeSet;
