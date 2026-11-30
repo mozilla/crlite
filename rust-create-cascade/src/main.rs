@@ -26,8 +26,8 @@
 //!    { IssuerSPKIHash || Serial : "IssuerSPKIHash, Serial in /revoked/" }.
 //!
 //! The IssuerSPKIHash and Serial values in these definitions are octet strings. We obtain
-//! IssuerSPKIHash by applying `URL_SAFE.decode(...)` (padded URL-safe base64) to a file name. We
-//! obtain Serial by applying `hex::decode(...)` to a line of a file.
+//! IssuerSPKIHash by applying padded URL-safe base64 decoding to a file name. We
+//! obtain Serial by applying hex decoding to a line of a file.
 //!
 
 extern crate base64;
