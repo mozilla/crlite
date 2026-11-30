@@ -3,23 +3,23 @@
  * file, You can obtain one at http://mozilla.org/MPL/2.0/. */
 
 use crate::{
-    decode_issuer, decode_serial, list_issuer_file_pairs, CheckableFilter, FilterBuilder,
-    KnownSerialIterator, ReasonSet, RevokedSerialAndReasonIterator, Serial,
+    CheckableFilter, FilterBuilder, KnownSerialIterator, ReasonSet, RevokedSerialAndReasonIterator,
+    Serial, decode_issuer, decode_serial, list_issuer_file_pairs,
 };
-use base64::engine::general_purpose::URL_SAFE;
 use base64::Engine;
-use clubcard::{builder::*, Clubcard};
+use base64::engine::general_purpose::URL_SAFE;
+use clubcard::{Clubcard, builder::*};
 
 use clubcard_crlite::{
-    builder::*, CRLiteClubcard, CRLiteCoverage, CRLiteKey, CRLiteQuery, Encoding, IssuerSpkiHash,
+    CRLiteClubcard, CRLiteCoverage, CRLiteKey, CRLiteQuery, Encoding, IssuerSpkiHash, builder::*,
 };
 
 use log::*;
 use rayon::iter::{IntoParallelRefIterator, ParallelIterator};
 use std::collections::HashSet;
 use std::fs::File;
-use std::io::prelude::Write;
 use std::io::BufReader;
+use std::io::prelude::Write;
 use std::path::Path;
 
 /// `estimated_block_bits` estimates the size of the pair of ribbons that encodes a

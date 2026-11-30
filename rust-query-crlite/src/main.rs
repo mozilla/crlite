@@ -323,7 +323,9 @@ impl CRLiteDB {
         filters.sort_by_key(|x| x.name().to_string());
 
         if filters.is_empty() {
-            error!("No CRLite filters found. All results will indicate NotCovered. Use --update to download filters.");
+            error!(
+                "No CRLite filters found. All results will indicate NotCovered. Use --update to download filters."
+            );
         } else if let Some(time) = most_recent_time {
             if let Ok(duration) = std::time::SystemTime::now().duration_since(time) {
                 info!(

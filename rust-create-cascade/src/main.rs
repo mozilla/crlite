@@ -44,8 +44,8 @@ extern crate statsd;
 extern crate stderrlog;
 extern crate tempfile;
 
-use base64::engine::general_purpose::URL_SAFE;
 use base64::Engine;
+use base64::engine::general_purpose::URL_SAFE;
 use clap::Parser;
 use log::*;
 use rayon::iter::{IntoParallelRefIterator, ParallelIterator};
@@ -1029,21 +1029,21 @@ fn main() {
 #[cfg(test)]
 mod tests {
     use super::{
-        cascade_helper::create_cascade, clubcard_helper::create_clubcard, count_all, crlite_key,
-        decode_issuer, decode_serial, write_revset_and_delta, write_stash, CheckableFilter, Reason,
-        ReasonSet,
+        CheckableFilter, Reason, ReasonSet, cascade_helper::create_cascade,
+        clubcard_helper::create_clubcard, count_all, crlite_key, decode_issuer, decode_serial,
+        write_revset_and_delta, write_stash,
     };
-    use base64::engine::general_purpose::URL_SAFE;
     use base64::Engine;
+    use base64::engine::general_purpose::URL_SAFE;
     use clubcard_crlite::{CRLiteClubcard, Encoding};
-    use rand::rngs::OsRng;
     use rand::RngCore;
+    use rand::rngs::OsRng;
     use rust_cascade::{Cascade, HashAlgorithm};
     use std::collections::HashSet;
     use std::convert::TryInto;
     use std::io::Write;
     use std::path::PathBuf;
-    use tempfile::{tempdir, TempDir};
+    use tempfile::{TempDir, tempdir};
 
     struct TestEnv {
         dir: TempDir,
