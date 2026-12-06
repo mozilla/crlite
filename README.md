@@ -84,6 +84,6 @@ Moves certificate metadata from the Redis cache to persistent storage. Lists all
 ## Credits
 
 * The CRLite research team: James Larsich, David Choffnes, Dave Levin, Bruce M. Maggs, Alan Mislove, and Christo Wilson.
-* Benton Case for [certificate-revocation-analysis](https://github.com/casebenton/certificate-revocation-analysis), which kicked off this effort.
+* Benton Case for [certificate-revocation-analysis]([https://github.com/casebenton/certificate-revocation-analysis](https://web.archive.org/web/20250723133426/https://github.com/casebenton/certificate-revocation-analysis)), which kicked off this effort.
 * Mark Goodwin for the original Python [`filter_cascade`](https://gist.githubusercontent.com/mozmark/c48275e9c07ccca3f8b530b88de6ecde/raw/19152f7f10925379420aa7721319a483273d867d/sample.py) and the [`filter-cascade`](https://github.com/mozilla/filter-cascade) project.
 * Dana Keeler and Mark Goodwin together for the Rust [`rust-cascade`](https://github.com/mozilla/rust-cascade).
